@@ -4,11 +4,15 @@ plugins {
 
 android {
     namespace = "com.jawnnypoo.physicslayout.sample"
-    compileSdk = 35
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "com.jawnnypoo.physicslayout.sample"
-        minSdk = 21
+        minSdk = 24
         targetSdk = 35
         versionCode = 102
         versionName = "1.0.2"
@@ -54,6 +58,7 @@ dependencies {
     implementation(libs.circle.image.view)
 
     implementation(libs.coil)
+    implementation(libs.coilNetworkOkhttp)
 
     implementation(libs.retrofit)
     implementation(libs.retrofit.moshi)
